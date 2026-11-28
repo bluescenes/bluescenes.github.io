@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>retractable naginata</title>
+
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<header class="site-nav">
+  <ul class="nav-inner">
+    <li><a class="tab" href="../index.html#home">Home</a></li>
+    <li class="dropdown">
+      <span class="note">technical?</span>
+      <a class="tab" href="../index.html#projects/ideas">Projects</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#projects/ideas">Ideas</a>
+        <a href="../index.html#projects/pocs">PoCs</a>
+      </div>
+    </li>
+    <li class="dropdown">
+      <span class="note">CV?</span>
+      <a class="tab" href="../index.html#about">About</a>
+      <div class="dropdown-menu"><a href="../index.html#about">CV</a></div>
+    </li>
+    <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+    <li class="dropdown">
+      <a class="tab" href="../index.html#misc/log">Misc</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#misc/log">Entry Log</a>
+        <a href="../index.html#misc/analysis">Analysis</a>
+      </div>
+    </li>
+  </ul>
+</header>
+
+<main>
+  <a class="back-link" href="../index.html#projects/ideas">← Back to Projects</a>
+
+  <div class="project-header">
+    <h1 class="section-label">Retractable Naginata</h1>
+    <p class="project-tagline">Cosplay! Weapon!</p>
+    <div class="tag-row">
+      <span class="tag">solidworks</span>
+      <span class="tag">3D printing</span>
+      <span class="tag">cosplay</span>
+      <span class="tag">wip</span>
+    </div>
+  </div>
+
+  <div class="project-section">
+    <h2>On cosplaying</h2>
+    <p>Certain creators in the engineering community when I rot on Youtube really inspire me (^^ゞ. I think it started when I viewed solidworks as more than just a means to an end for engineering (university projects in the first year) when I saw the <a href="https://youtu.be/-yfm70TfE68?si=8DsJ3ZBphrbn7rka" target="_blank">speedmodeling competitions</a>.</p>
+
+    <p>They're very short, 5 minutes usually, as I see professionals who do CAD for a living compete on who's the fastest to model obscure, complex models when I eat dinner or something. It then bled to me wanting to learn how to make accessories of fictional characters.</p>
+  </div>
+
+  <div class="project-section">
+    <h2>Blade attempts</h2>
+    <p class="gallery-intro">The <a href="https://www.youtube.com/watch?v=MYv9Ai4kuSM&t=1299s" target="_blank">yt video</a> that taught me to model <span class="hover-note" tabindex="0">this<span class="hover-note-box"><img src="../assets/retractable-naginata/bladeAttempt1.jpg"></span></span> step by step for the first 8:20 minutes had taught me a lot of valuable ways to play with solidworks in ways I had never seen before, considering I only ever initially did Solidworks to pass the CSWA.</p>
+
+    <div class="attempt-row model-row">
+      <figure class="attempt-figure">
+        <div class="model-stage compact">
+          <model-viewer
+                  src="../assets/retractable-naginata/blade_attempt1.glb"
+                  alt="First blade attempt"
+                  camera-controls
+                  shadow-intensity="0.8"
+                  exposure="0.6"
+                  min-camera-orbit="auto auto 15%"
+                  max-camera-orbit="auto auto 300%"
+                  min-field-of-view="5deg"
+                  environment-image="neutral">
+          </model-viewer>
+        </div>
+        <figcaption>first learning</figcaption>
+      </figure>
+      <p>For how scuffed it looked, I liked it a lot. Seeing the before and after my learning experience always brought me great joy.
+        <br> <br>
+      Helped me visualize chamfers and fillets more, I think.
+      </p>
+    </div>
+  </div>
+
+    <div class="project-section">
+      <h3 class="section-label">On cosplaying relations</h3>
+      <p>After this attempt, I more or less had always planned to use parametric CAD to help me with designing cosplay weapons for the characters I play as! And since I became somewhat more confident after, I had dove into it.</p>
+
+      <p>One of many had been a character from a game I played called <span class="hover-note" tabindex="0">Yanagi<span class="hover-note-box"><img src="../assets/retractable-naginata/yanagiGif.gif" loading="lazy"></span></span>. She wields a sort of naginata that has a retractable shaft to make it a katana, as can be seen below.</p>
+
+      <div class="attempt-row">
+        <figure class="attempt-figure">
+          <video controls preload="metadata" muted>
+            <source src="../assets/retractable-naginata/yanagiWeaponExtend.mp4" type="video/mp4">
+          </video>
+        </figure>
+
+        <p>It's a pretty fast-paced combat game, and you can slow it down in the controls to see it more in detail about which part I'm referring to. <br><br> But that little show of extending the pole further from nothing is.. impossible.</p>
+      </div>
+
+      <p>I also scraped the game's files for the STL file! And realized they did not render nearly as much, since they laid a light map and mesh pngs over it for the holes and things like that. There's not much you can do with imported meshes to be honest. So I took lots of slow-winded freeze frames and scaled her height with mine for the dimensions/ratios from <span class="hover-note" tabindex="0">scratch<span class="hover-note-box">With the clock base being the origin for my part</span></span>.</p>
+
+      <p>I chose the route of making a telescopic mechanism to extend the poles since that's the whole point of making it kinda.</p>
+
+      <h3 class="subsection-heading">Second pass</h3>
+      <p>Below is my own take on said naginata (❁´◡`❁). Fully extended, it's around 1924mm, mostly for troubleshooting and rod mechanisms.</p>
+      <div class="model-stage" id="bladeStage">
+        <model-viewer
+                id="mainBladeViewer"
+                src="../assets/retractable-naginata/yanagi_render.glb"
+                alt="Second model"
+                camera-controls
+                auto-rotate
+                shadow-intensity="0.9"
+                exposure="0.65"
+                min-camera-orbit="auto auto 15%"
+                max-camera-orbit="auto auto 30%"
+                min-field-of-view="5deg"
+                environment-image="neutral">
+        </model-viewer>
+        <div class="model-toolbar">
+          <span id="bladeCaption">67!</span>
+          <div class="model-btn-group">
+            <button type="button" class="model-btn" data-blade="v2" aria-pressed="true">Blade v2</button>
+            <button type="button" class="model-btn" data-blade="v1" aria-pressed="false">Blade v1</button>
+            <button type="button" class="model-btn" id="toggleSpin" aria-pressed="true">Auto-rotate</button>
+            <button type="button" class="model-btn" id="resetCam">Reset view</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+<!--  solidworks-->
+  <div class="project-section">
+    <h2>Important details</h2>
+    <p> There's a few things to note with the model itself. For example, the weapon should have a functional <span class="hover-note" tabindex="0">clock<span class="hover-note-box"><img src="../assets/retractable-naginata/clock.jpg"></span></span> around the middle, on both sides. Right before the start of the blade. I already bought the mechanical hands and am still figuring out the mechanical clock itself. Once I finished tinkering with both dials, I'll then fine tune the design further.</p>
+
+    <p> Said <span class="hover-note" tabindex="0">clock base<span class="hover-note-box"><img src="../assets/retractable-naginata/theMessClock.jpg">forgot to flip the slicer..</span></span> is shelled and split into two.</p>
+
+    <figure class="photo-frame">
+      <img src="../assets/retractable-naginata/CrossClock.jpg">
+      <figcaption>cross sectioned model</figcaption>
+    </figure>
+
+    <p>The <span class="hover-note" tabindex="0">extruded cut in the middle<span class="hover-note-box"><img src="../assets/retractable-naginata/SlotInsize.jpg"></span></span> is for me to slot a carbon fiber tube I have into that section of the structure for rigidity in the future.</p>
+
+    <p>For the blade itself, to be honest, I'm still a little conflicted. I can make it out of acrylic I guess? Then sand it down. Though my main idea for now is saving some more money for resin and pour silver-ish layers on a surrounded mold area beneath a printed, thin blade frame layout then sand the resin off for the <span class="hover-note" tabindex="0">chamfers<span class="hover-note-box">Which would then offer me the possibility of installing lights through the blade, though I'm not sure whether I want that or not, since I'm afraid it might look like a cheap aliexpress toy then</span></span>.</p>
+
+    <p>There's also the design concerns of the telescopic tubes itself. I got pvc pipes from the local Gamma. One of the tubes at the Gamma were out so I replaced it with a <span class="hover-note" tabindex="0">carbon fiber one<span class="hover-note-box">Can't cut the pipes for any locking mechanisms then I guess</span></span>.</p>
+
+    <div class="image-pair">
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/retractable-naginata/pipes.jpg">
+        </figure>
+        <figcaption>Pipes</figcaption>
+      </figure>
+
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/retractable-naginata/pipes2.jpg">
+        </figure>
+        <figcaption>With sizes of 32, 25 (1 inch), 19, 16 mm</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!--  rods -->
+  <div class="project-section">
+    <h2>3D printed PoCs</h2>
+    <p>After the primitive modeling, I printed a few test prints, mostly around the main base area of the mechanism.</p>
+    <div class="image-pair">
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/retractable-naginata/theMess.jpg" class="crispy">
+        </figure>
+        <figcaption>Base mechanism w hole for carbon fiber rod</figcaption>
+      </figure>
+
+      <figure class="photo-frame">
+          <figure class="photo-figure">
+            <img src="../assets/retractable-naginata/crispy.jpg">
+          </figure>
+        <figcaption>crispy supports removal with extruded cut for 32mm tube</figcaption>
+      </figure>
+    </div>
+
+      <p>I finished printing the easy parts, and I'm mostly satisfied with black PLA. Once I'm done, I'll likely paint all the tubes black.</p>
+    <div class="image-pair">
+      <figure class="photo-frame">
+          <figure class="photo-figure">
+            <img src="../assets/retractable-naginata/print1_1.jpg">
+          </figure>
+          <figcaption>Slide in thingy</figcaption>
+        </figure>
+
+        <figure class="photo-frame">
+          <figure class="photo-figure">
+            <img src="../assets/retractable-naginata/highlightedtube.jpg">
+          </figure>
+          <figcaption>One of many parts for the 32mm tube</figcaption>
+        </figure>
+    </div>
+  </div>
+
+  <!-- bayonet mount -->
+  <div class="project-section">
+    <h2>Connecting rods</h2>
+    <p>For locking all the tubes in its compressed state, I had been thinking of a bayonet mount and made a concept of it in solidworks.</p>
+
+    <figure class="photo-frame">
+      <img src="../assets/retractable-naginata/bayonetSolid.jpg">
+      <figcaption>Solidworks the the</figcaption>
+    </figure>
+
+    <p>Was wondering of how I could have this locking mechanism for the main lock! And with the spring at the very base of the first extruded tube? For a little kick more than anything functional like existing bayonet mounts tbh. Other than that, I kinda dunno how to make it fast. The rest of the tubes would just be T-shaped connectors, and I think I'll look into tent ropes more to see if I can straighten them better.</p>
+    <div class="image-pair">
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/retractable-naginata/bayonet.jpg">
+        </figure>
+        <figcaption>Side 1</figcaption>
+      </figure>
+
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/retractable-naginata/bayonet1.jpg">
+        </figure>
+        <figcaption>Side 2</figcaption>
+      </figure>
+    </div>
+
+    <p>Essentially this but thinner and attached to the very base? I'm still not certain whether this is the best approach, but I can't bother. Rather this than being stuck in researching nonsense. Though I think I gotta make that circular guide a little bigger and more curved within for it to lock on the actual tubes.</p>
+    </div>
+
+  <div class="project-section">
+    <h2>Uhh</h2>
+    <p>Will update when I'm done, documenting stuff often isn't my greatest forte (❁´◡`❁). Truth be told, I didn't even begin on modeling the blade's scabbard either, since I'm paralyzed on the blade material and design. Fortunately, the rods are close to completion.</p>
+  </div>
+
+</main>
+
+
+<div class="quote-widget" id="quoteWidget">
+  <div class="pengu" id="quoteMascot" title="Click for another one">
+    <img src="../img/pengu.png" alt="quote when the quote" class="crisp">
+  </div>
+  <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>

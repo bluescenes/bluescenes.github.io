@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website logs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap" rel="stylesheet"><!-- one level up, since this file lives in /projects -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute">
+    <defs>
+        <filter id="wobble">
+            <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="5"/>
+        </filter>
+        <filter id="wobble-soft">
+            <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+        </filter>
+    </defs>
+</svg>
+
+<header class="site-nav">
+    <ul class="nav-inner">
+        <li><a class="tab" href="../index.html#home">Home</a></li>
+        <li class="dropdown">
+            <span class="note">technical?</span>
+            <a class="tab" href="../index.html#projects/ideas">Projects</a>
+            <div class="dropdown-menu">
+                <a href="../index.html#projects/ideas">Ideas</a>
+                <a href="../index.html#projects/pocs">PoCs</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <span class="note">CV?</span>
+            <a class="tab" href="../index.html#about">About</a>
+            <div class="dropdown-menu"><a href="../index.html#about">CV</a></div>
+        </li>
+        <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+        <li class="dropdown">
+            <a class="tab" href="../index.html#misc/log">Misc</a>
+            <div class="dropdown-menu">
+                <a href="../index.html#misc/log">Entry Log</a>
+                <a href="../index.html#misc/analysis">Analysis</a>
+            </div>
+        </li>
+    </ul>
+</header>
+
+<main>
+    <a class="back-link" href="../index.html#misc/log">← Back to Entry Log</a>
+
+    <div class="project-header">
+        <h1 class="section-label">Website</h1>
+        <p class="project-tagline">28/02/2026</p>
+    </div>
+
+    <div class="project-section">
+        <p>The reason for a website to begin with is beacause I wanted an archive of my own so I can see how far I got, that's all. And for some strange reason, I didn't like instagram pages all <span class="hover-note" tabindex="0">that much<span class="hover-note-box">too much bloat and distracting stuff</span></span>.</p>
+
+        <h2>Styling</h2>
+        <p>html was a dogwalk, considering I learnt the language long ago. I mogged that shi. Javascript was surpringsingly pleasant. CSS is.. oh my god.. CSS. For how short <code>&lt;style.css&gt;</code> was in hindsight compared to how many hours I poured in there, it was so, so tedious.</p>
+        <ul class="log-swatches" aria-label="herta colors">
+            <li><span style="background:var(--bg, #2a2542)"></span>page</li>
+            <li><span style="background:var(--bg-elevated, #332c4e)"></span>cards, extras</li>
+            <li><span style="background:var(--accent, #7a56ae)"></span>selected</li>
+            <li><span style="background:var(--accent-light, #b19dcc)"></span>edges</li>
+        </ul>
+
+        <p>Most of these colors are picked from my favorite character's <a href="https://www.color-hex.com/color-palette/1058423" target="_blank">color palette</a>. Though I did crank up the contrast in the values since the original had the text color blending in too much.</p>
+
+        <p>The fonts are also re-trialed often since I didn't like the basic fonts by jetbrains much. I rotted on Google Fonts for ones that pair together well. For the tabs and big labels, Space Grotesk was the one, and mono for the little bits around the edges. I liked Cantarell for the project headings but the letters were a little too wide so it irked me. I added a negative <code>letter-spacing</code> for the <code>&lt;h2&gt;</code> and I think I still like the look. The rest weren't too big of an issue.</p>
+    </div>
+
+    <div class="project-section">
+        <h2>Scrollbar</h2>
+        <p>I also made another scrollbar for the Projects tab. The cards scroll. The dashed drawings and the purple bar are drawn alongside them. The code measures how much of the list fits in the pane to decide how tall the bar should be. Then it reads how far I've scrolled to decide where the thumb goes. Halfway down the list means halfway through the space the thumb is allowed to travel, not halfway through the full track.</p>
+
+        <div class="ideas-pane-wrap">
+            <div class="ideas-scroll" data-scroll-pane tabindex="0" role="region" aria-label="Projects scrollbar demo">
+                <div class="card-grid">
+                    <div class="card"><div class="card-thumb">01</div><p class="card-title">Proving my point</p></div>
+                    <div class="card"><div class="card-thumb">02</div><p class="card-title">2</p></div>
+                    <div class="card"><div class="card-thumb">03</div><p class="card-title">3</p></div>
+                    <div class="card"><div class="card-thumb">04</div><p class="card-title">4</p></div>
+                    <div class="card"><div class="card-thumb">05</div><p class="card-title">5</p></div>
+                    <div class="card"><div class="card-thumb">06</div><p class="card-title">6</p></div>
+                    <div class="card"><div class="card-thumb">07</div><p class="card-title">7</p></div>
+                    <div class="card"><div class="card-thumb">08</div><p class="card-title">8</p></div>
+                    <div class="card"><div class="card-thumb">09</div><p class="card-title">9</p></div>
+
+                </div>
+            </div>
+
+            <div class="scroll-track" aria-hidden="true">
+                <div class="scroll-thumb" data-scroll-thumb></div>
+            </div>
+        </div>
+        <br>
+        <p>I forgot most things I did, to be honest, all I remembered was frustration for months. I'm not the best at documentation either, so that definitely didn't help, since I don't have any images of the old styles before I refined it.</p>
+
+    </div>
+
+    <div class="project-section">
+        <h2>In compressing images</h2>
+        <p>I used an image compressor to lighten the heavy load the images put on it! Especially for my travel gallery. Just searching a converter <span class="hover-note" tabindex="0">website<span class="hover-note-box">Squoosh is an image compression & conversion by Google that shrinks image file sizes while looking the same</span></span> and lots of manual labor was all it took. Because there's no batch uploads, and I don't wanna search the net for a solution since I didn't mind.</p>
+
+        <div class="image-pair">
+            <figure class="attempt-figure">
+                <div class="photo-frame">
+                    <img src="../assets/htmlLog/uncompressedPics.jpg">
+                    <figcaption>uncompressed</figcaption>
+                </div>
+            </figure>
+            <figure class="attempt-figure">
+                <div class="photo-frame">
+                    <img src="../assets/htmlLog/compressed.jpg">
+                    <figcaption>compressed woo</figcaption>
+                </div>
+            </figure>
+        </div>
+
+        <p>This is especially useful for my Travels gallery, and I made sure the <code>loading</code> is set to <code>lazy</code> as well for that entire hoard.</p>
+
+        <p>For the <a href="../hobbies/travels.html" target="_blank">travel/life page</a>, I started out looking at a <a href="https://www.w3schools.com/howto/howto_css_image_grid_responsive.asp" target="_blank">W3Schools photo grid example</a> and picked up from there.</p>
+
+    </div>
+
+    <div class="project-section">
+        <h1 class="section-label">Website mascot</h1>
+        <p><span class="hover-note" tabindex="0">Pengu<span class="hover-note-box"><img src="../assets/htmlLog/penguReal.jpg"></span></span>! One of my many plushies.</p>
+
+        <figure class="photo-frame">
+            <img src="../assets/htmlLog/pengu.jpg">
+            <figcaption>Avast, fowl fiend!</figcaption>
+        </figure>
+
+        <p>I wanted a little 64 × 64 px icon for the quotes. I drew it in my usual drawing program, which I'm not used to drawing pixel art. I had great fun capturing it in pixels. Kinda nice. It's a good thing I remembered to begin the timelapse before continuing further with the penguin drawing.</p>
+
+        <div class="attempt-row">
+            <div class="attempt-figure">
+                <video id="pengu-drawing" controls preload="metadata" muted>
+                    <source src="../assets/htmlLog/pengu.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <p>Originally, I wanted flat colors, which you can see at <a id="pengu-timestamp" href="../assets/htmlLog/pengu.mp4#t=18" aria-label="Jump to 18 seconds in the Pengu video">0:18</a>. From afar, it reminded me a little too much of the Linux penguin, <span class="hover-note" tabindex="0">Tux<span class="hover-note-box"><img src="../assets/htmlLog/tux.png" alt="Tux, the Linux penguin"></span></span>.
+
+            <br><br>
+            So I added lineweight and shading with dark purple and light with yellow for the mascot he is now. The quote rotator was also the first true Javascript bit I did, and refined over time.</p>
+        </div>
+
+        <p>Then months before me writing this I wanted him to fade when the reader is at the part where there's text detected. It watches a patch at the bottom right of the screen and dims him if a paragraph or heading enters that patch. Hover and he comes back.</p>
+
+        <p>I drew the speech bubble with CSS instead of like my old drawing for its speech bubble since I added long quotes. The box hugs the quote with a little padding, so a short line like “Owowow” gets a tiny bubble, and a longer quote can wrap without spill. I used four shadows with no blur, one on each side, to draw the border. The speech bubble pointing at Pengu's beak is made of two stepped shapes. One for outline and one for filling, so it looks like part of the same bubble.</p>
+
+    </div>
+
+    <div class="project-section">
+        <h2>Naginata viewers</h2>
+        <p>The reason why I imported the solidworks file to begin with was when I realized in my first-years that Powerpoint had also been compatible with glb files. Thus my presentation for engineering projects had been seamless and has quite a few nice transitions with the CAD design ( •̀ .̫ •́ )✧.</p>
+
+        <p>Naturally, I also dug into glbs and the likes of it in websites! Specifically, I also looked at tech websites like <a href="https://webflow.com/made-in-webflow/apple" target="_blank">Apple</a> and some more <a href="https://www.anantagame.com/" target="_blank">game</a> websites to see how they <span class="hover-note" tabindex="0">animate<span class="hover-note-box">I think it's just a lot, lot of images that load as you scroll, a technique both of them uses?</span></span>. Though not my use case, they were really cool to stare at.</p>
+
+        <p>I loaded <code>&lt;model-viewer&gt;</code> once at the top of the page, then gave each viewer a <code>src</code> pointing to a <code>.glb</code> and turned on <code>camera-controls</code>. That gives me controls real neatly. And it took a lot of assigning materials for it to look that polished and metallic!</p>
+
+        <p>The first attempt sits in a smaller viewer beside the text, and the comparison gets a wider one underneath. On a narrow screen, the small viewer and its paragraph stack instead of trying to jam in together. That bit is for CSS mines.. the model and its controls re-used.</p>
+    </div>
+
+    <div></div>
+
+</main>
+
+
+<div class="quote-widget" id="quoteWidget">
+    <div class="pengu" id="quoteMascot" title="Click for another one">
+        <img src="../img/pengu.png" alt="quote when the quote" class="crisp">
+    </div>
+    <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

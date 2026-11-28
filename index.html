@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naanan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<header class="site-nav">
+  <ul class="nav-inner" role="tablist">
+    <li><button class="tab" role="tab" data-tab="home" aria-selected="true">Home</button></li>
+    <li class="dropdown">
+      <span class="note">technical?</span>
+      <button class="tab" role="tab" data-tab="projects">Projects</button>
+      <div class="dropdown-menu">
+        <button data-tab="projects" data-sub="ideas">Ideas</button>
+        <button data-tab="projects" data-sub="pocs">PoCs</button>
+      </div>
+    </li>
+    <li class="dropdown">
+      <span class="note">CV?</span>
+
+      <button class="tab" role="tab" data-tab="about">About</button>
+      <div class="dropdown-menu">
+        <button data-tab="about">CV</button>
+      </div>
+    </li>
+    <li><button class="tab" role="tab" data-tab="hobbies">Hobbies</button></li>
+    <li class="dropdown">
+      <button class="tab" role="tab" data-tab="misc">Misc</button>
+      <div class="dropdown-menu">
+        <button data-tab="misc" data-sub="log">Entry Log</button>
+        <button data-tab="misc" data-sub="analysis">Analysis</button>
+      </div>
+    </li>
+  </ul>
+</header>
+
+<main>
+  <!--main page-->
+  <section class="panel" id="panel-home" data-panel="home" role="tabpanel">
+    <h2 class="section-label">About me</h2>
+    <div class="featured-grid">
+      <div class="hero-card wobble-frame">
+        <img src="assets/indexMisc/self1.jpg"/>
+      </div>
+      <div class="hero-text">
+        <p>Hi! I'm Ngan, a mechatronics student, currently studying in The Netherlands.</p>
+        <p>This corner of the internet is my archive to look back upon. Where I keep the things I build and the things I'm curious about.</p>
+        <p>Whenever I'm free, I find myself grinding games & minesweeper, drawing, lurking around the gym, cycling and <span class="hover-note" tabindex="0">snooping<span class="hover-note-box"><img src="assets/life/cycle.jpg" alt="The moon has never caught me sleeping."></span></span> nearby views at night, and baking absurd(ly sweet) <span class="hover-note" tabindex="0">dishes<span class="hover-note-box"><img src="assets/life/cake1.jpg"></span></span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--projects-->
+  <section class="panel" id="panel-projects" data-panel="projects" role="tabpanel" hidden>
+    <h2 class="section-label">Projects</h2>
+    <div class="sub-tabs" role="tablist">
+      <button class="sub-tab" data-sub-panel="ideas" aria-selected="true">Ideas</button>
+      <button class="sub-tab" data-sub-panel="pocs" aria-selected="false">PoCs</button>
+      <button class="gallery-toggle" id="galleryToggle" aria-pressed="false" title="Toggle gallery view"></button>
+    </div>
+
+    <div class="sub-panel" data-sub="ideas">
+      <div class="ideas-pane-wrap">
+        <div class="ideas-scroll" data-scroll-pane>
+          <div class="card-grid">
+            <a class="card wobble-frame" href="projects/retractable-naginata.html">
+              <div class="card-thumb"><img src="assets/retractable-naginata/bladeboom.jpg"></div>
+              <h3 class="card-title">Retractable naginata</h3>
+              <p class="card-desc">solidworks is a nightmare</p>
+            </a>
+            <a class="card wobble-frame" href="projects/cubandBaal.html">
+              <div class="card-thumb"><img src="assets/cubandBaal/thumbnailBaal.jpeg"></div>
+              <h3 class="card-title">Cat Cube</h3>
+              <p class="card-desc">Encouraging recreation for everyone</p>
+            </a>
+            <a class="card wobble-frame" href="projects/matrix-visors.html">
+              <div class="card-thumb"><img src="assets/matrix-visors/frontVisor.jpg"></div>
+              <h3 class="card-title">Matrix visors</h3>
+              <p class="card-desc">I don't have money</p>
+            </a>
+            <a class="card wobble-frame" href="projects/motorizing-rc-plane.html">
+              <div class="card-thumb"><img src="assets/rc-plane/planeHorizon.jpg"></div>
+              <h3 class="card-title">motorizing the rc plane</h3>
+              <p class="card-desc">what else can I say</p>
+            </a>
+
+
+            <!--            <article class="card wobble-frame"><div class="card-thumb">img</div><h3 class="card-title">idea-name</h3><p class="card-desc">summary</p></article>-->
+<!--            <article class="card wobble-frame"><div class="card-thumb">imgsrc</div><h3 class="card-title">idea-name</h3><p class="card-desc">1</p></article>-->
+          </div>
+        </div>
+        <div class="scroll-track"><div class="scroll-thumb" data-scroll-thumb></div></div>
+      </div>
+    </div>
+
+    <div class="sub-panel" data-sub="pocs" hidden>
+      <div class="card-grid">
+        <article class="card wobble-frame"><div class="card-thumb">nothing to see here</div><h3 class="card-title">tba</h3><p class="card-desc">tba</p></article>
+<!--        <article class="card wobble-frame"><div class="card-thumb">img</div><h3 class="card-title">poc-name</h3><p class="card-desc">1</p></article>-->
+<!--        <article class="card wobble-frame"><div class="card-thumb">img</div><h3 class="card-title">poc-name</h3><p class="card-desc">1</p></article>-->
+      </div>
+    </div>
+  </section>
+
+  <!--about-->
+  <section class="panel" id="panel-about" data-panel="about" role="tabpanel" hidden>
+    <h2 class="section-label">About</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <p style="color:var(--muted); margin:0 0 12px;">A student with the tortoise's speed and the hare's work ethics.</p>
+        <a href="assets/indexMisc/CV.pdf" target="_blank" rel="noopener noreferrer" class="btn" style="text-decoration: none;">View CV ↗</a>
+      </div>
+      <div class="about-card">
+        <ul class="cv-list">
+          <li><strong>Education</strong>Mechatronics Bsc, Fontys University of Applied Sciences, 2024</li>
+          <li><strong>Currently</strong>Rotting on a <a href="https://www.mailleartisans.org/articles/articledisplay.php?key=19" target="_blank">chainmail guide</a></li>
+          <li><strong>Stack</strong>Python, Pygame, C++, html, CSS, SOLIDWORKS, LaTeX</li>
+          <li><strong>Previously</strong>Blender</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!--life and hobbies-->
+  <section class="panel" id="panel-hobbies" data-panel="hobbies" role="tabpanel" hidden>
+    <h2 class="section-label">Hobbies</h2>
+    <p>Making this made me realize I take images never.</p>
+    <div class="hobby-grid">
+      <a class="hobby-card wobble-frame" href="hobbies/cosplay.html"><h3>Cosplay</h3><p>Hoarding more resources for plans.</p></a>
+      <a class="hobby-card wobble-frame" href="hobbies/travels.html"><h3>Life</h3><p>Primarily travel pics and my highs.</p></a>
+      <a class="hobby-card wobble-frame" href="#"><h3>Art</h3><p>Sketches, studies? Will add.. eventually.</p></a>
+    </div>
+  </section>
+
+
+  <!--misc-->
+  <section class="panel" id="panel-misc" data-panel="misc" role="tabpanel" hidden>
+    <h2 class="section-label">Misc</h2>
+    <div class="sub-tabs" role="tablist">
+      <button class="sub-tab" data-sub-panel="log" aria-selected="true">Entry Log</button>
+      <button class="sub-tab" data-sub-panel="analysis" aria-selected="false">Analysis</button>
+    </div>
+
+<!--    logs-->
+    <div class="sub-panel" data-sub="log">
+      <div class="log-list">
+        <a class="log-item" href="logs/entry1-htmlWebsite.html">
+          <span class="log-date">[28/02/2026]</span>
+          <p><strong>Website</strong> ✧ misc of my learning of html, css, and js for this website.</p>
+        </a>
+        <div class="log-item"><span class="log-date">[04/10/2026]</span><p><strong>Cat cube misc</strong> ✧ misc of the side efforts of making the cube and images.</p></div>
+        <div class="log-item"><span class="log-date">[25/11/2026]</span><p><strong>Naginata misc</strong> ✧ misc of my learning of solidworks and production proceses.</p></div>
+      </div>
+    </div>
+    <div class="sub-panel" data-sub="analysis" hidden>
+      <p style="color:var(--muted); max-width:60ch;">Tba eueueueu</p>
+    </div>
+  </section>
+
+</main>
+
+
+<!--Pengu-->
+<div class="quote-widget" id="quoteWidget">
+  <div class="pengu" id="quoteMascot" title="Click for another one">
+    <img src="img/pengu.png" alt="quote when the quote" class="crisp">
+  </div>
+  <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

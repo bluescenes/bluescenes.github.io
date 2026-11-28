@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>matrix visors</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<header class="site-nav">
+  <ul class="nav-inner">
+    <li><a class="tab" href="../index.html#home">Home</a></li>
+    <li class="dropdown">
+      <span class="note">technical?</span>
+      <a class="tab" href="../index.html#projects/ideas">Projects</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#projects/ideas">Ideas</a>
+        <a href="../index.html#projects/pocs">PoCs</a>
+      </div>
+    </li>
+    <li class="dropdown">
+      <span class="note">CV?</span>
+      <a class="tab" href="../index.html#about">About</a>
+      <div class="dropdown-menu"><a href="../index.html#about">CV</a></div>
+    </li>
+    <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+    <li class="dropdown">
+      <a class="tab" href="../index.html#misc/log">Misc</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#misc/log">Entry Log</a>
+        <a href="../index.html#misc/analysis">Analysis</a>
+      </div>
+    </li>
+  </ul>
+</header>
+
+<main>
+  <a class="back-link" href="../index.html#projects/ideas">← Back to Projects</a>
+
+  <div class="project-header">
+    <h1 class="section-label">Matrix Visors</h1>
+    <p class="project-tagline">I don't have money</p>
+    <div class="tag-row">
+      <span class="tag">solidworks hell</span>
+      <span class="tag">cosplay</span>
+      <span class="tag">electronics</span>
+      <span class="tag">wip</span>
+    </div>
+  </div>
+
+  <div class="project-section">
+    <p>I didn't watch nor play anything Cyberpunk-related, yet a single one-off character from the <em>Edgerunners</em> music video named <span class="hover-note" tabindex="0">Sasha<span class="hover-note-box">She's a one-video character, so the cosplays of her aren't good either. I'll have to sew and make her costume myself, but that's for another day</span></span> got me cookalookin.</p>
+    <p>The goal is a see through wraparound matrix visor that sits cleanly on my head without sliding off the moment I look down.</p>
+    <div class="image-pair">
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/matrix-visors/visor.jpg">
+        </figure>
+        <figcaption>reference 1</figcaption>
+      </figure>
+
+      <figure class="photo-frame">
+        <figure class="photo-figure">
+          <img src="../assets/matrix-visors/visor2.jpg">
+        </figure>
+        <figcaption>the headset looks different with every frame..</figcaption>
+      </figure>
+    </div>
+
+  </div>
+
+  <div class="project-section">
+    <h2>PoA</h2>
+    <p>I mocked up the curvature and printed arguably the first important part, and more or less brute forced dimensions based on my own eyes and fine-tuned like 2 prints until I got a pair I found acceptable. I think I'll look into casting resin for this project, the prints are far too annoying to work with for several reasons, but that's for at the very end.</p>
+
+    <div class="poa-viewer">
+      <div class="poa-stage">
+        <img id="poaImg" src="../assets/matrix-visors/front2.jpg" alt="PoA">
+      </div>
+      <div class="poa-controls">
+        <div class="poa-pills" role="tablist" aria-label="Visor PoA views">
+          <button type="button" class="poa-pill" data-view="front" aria-pressed="true">Front</button>
+          <button type="button" class="poa-pill" data-view="side" aria-pressed="false">Side</button>
+          <button type="button" class="poa-pill" data-view="back" aria-pressed="false">Back / BOA</button>
+          <button type="button" class="poa-pill" data-view="detail" aria-pressed="false">Misc</button>
+        </div>
+        <span class="poa-caption" id="poaCaption">a scuffed PoA w my wig mannequin</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-section">
+
+    <h2>Hrefs</h2>
+    <p>To make the visor see-through <em>and</em> animated, the hardware rabbit hole led me to <a href="https://share.google/QC64A83EPoeZLx5sK" target="_blank" rel="noopener">transparent flexible and glass PCBs</a> so traces can run right across the lens without blocking my view, paired with tiny 1.0&times;1.0&nbsp;mm <a href="https://www.sparkfun.com/smd-led-addressable-rgb-apa-104-1010-pack-of-20.html" target="_blank" rel="noopener">APA-104-1010 addressable smd LEDs</a> to keep the matrix fine-pitched.</p>
+    <p>I also spiraled into the tightening mechanism for the headset itself. I own a VR headset that has the cranking mechanisms I most often see in cycling helmets and certain shoes, called a BOA fit system. And yeah I just bought two off the internet and chose the more reliable one of the two.</p>
+  </div>
+
+
+  <div class="project-section">
+    <h2>Progress</h2>
+    <p>Right now it's a pure PoA, mostly because I'm stalling modeling curves in solidworks <span class="hover-note" tabindex="0">itself<span class="hover-note-box">Also gotta then learn surfaces, with the flared out shapes in her head. Because I hate lofts as well</span></span>. I did a lot of sketchy things to get that curve, so I'd need to design it around an improvised version of that and also the BOA dial. Fortunately, the electronics is somewhat intuitive, though I'll prolly contact a pre-soldered board for the glass/flexible LEDs since I wouldn't wanna do that by hand..</p>
+  </div>
+</main>
+
+
+<div class="quote-widget" id="quoteWidget">
+  <div class="pengu" id="quoteMascot" title="Click for another one">
+    <img src="../img/pengu.png" alt="quote when the quote" class="crisp">
+  </div>
+  <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+
+<script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travels</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap" rel="stylesheet"><!-- one level up, since this file lives in /projects -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="wobble">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5"/>
+    </filter>
+    <filter id="wobble-soft">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </defs>
+</svg>
+
+<header class="site-nav">
+  <ul class="nav-inner">
+    <li><a class="tab" href="../index.html#home">Home</a></li>
+    <li class="dropdown">
+      <span class="note">technical?</span>
+      <a class="tab" href="../index.html#projects/ideas">Projects</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#projects/ideas">Ideas</a>
+        <a href="../index.html#projects/pocs">PoCs</a>
+      </div>
+    </li>
+    <li class="dropdown">
+      <span class="note">CV?</span>
+      <a class="tab" href="../index.html#about">About</a>
+      <div class="dropdown-menu"><a href="../index.html#about">CV</a></div>
+    </li>
+    <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+    <li class="dropdown">
+      <a class="tab" href="../index.html#misc/log">Misc</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#misc/log">Entry Log</a>
+        <a href="../index.html#misc/analysis">Analysis</a>
+      </div>
+    </li>
+  </ul>
+</header>
+
+<main>
+  <a class="back-link" href="../index.html#hobbies">← Back to Hobby / Studies</a>
+
+  <div class="project-header">
+    <h1 class="section-label">Life</h1>
+    <p class="project-tagline">Primarily travel pics and my highs</p>
+  </div>
+
+  <div class="life-gallery">
+    <img src="../assets/life/bay6.jpg" alt="" loading="lazy">
+    <img src="../assets/life/shark.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay4.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cycle3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/salmon.jpg" alt="" loading="lazy">
+    <img src="../assets/life/museum3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bike.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cat.jpg" alt="" loading="lazy">
+    <img src="../assets/life/duck2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/pond1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/misc.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cos2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/gripper2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/moth2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/museum1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/duck.jpg" alt="" loading="lazy">
+    <img src="../assets/life/miffy3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/fontys.jpg" alt="" loading="lazy">
+    <img src="../assets/life/food4.jpg" alt="" loading="lazy">
+    <img src="../assets/life/food3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/micropia1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bike1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/miffy1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay10.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cycle5.jpg" alt="" loading="lazy">
+    <img src="../assets/life/church1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/sky1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay14.jpg" alt="" loading="lazy">
+    <img src="../assets/life/museum2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/miffy.jpg" alt="" loading="lazy">
+    <img src="../assets/life/flamingo1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/gamma.jpg" alt="" loading="lazy">
+    <img src="../assets/life/gripper1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay11.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cos1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/sink.jpg" alt="" loading="lazy">
+    <img src="../assets/life/micropia2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/planes.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cos.jpg" alt="" loading="lazy">
+    <img src="../assets/life/museum4.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cycle4.jpg" alt="" loading="lazy">
+    <img src="../assets/life/crane.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cat2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/utrecht.jpg" alt="" loading="lazy">
+    <img src="../assets/life/windmill.jpg" alt="" loading="lazy">
+    <img src="../assets/life/pigeon.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bench.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay7.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cycle1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/miffy2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/micropia3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cake2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cat4.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay9.jpg" alt="" loading="lazy">
+    <img src="../assets/life/museum.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cycle.jpg" alt="" loading="lazy">
+    <img src="../assets/life/plane1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cat1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/flamingo.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay2.jpg" alt="" loading="lazy">
+    <img src="../assets/life/pigeon1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/shoe.jpg" alt="" loading="lazy">
+    <img src="../assets/life/drone.jpg" alt="" loading="lazy">
+    <img src="../assets/life/sky.jpg" alt="" loading="lazy">
+    <img src="../assets/life/can.jpg" alt="" loading="lazy">
+    <img src="../assets/life/utrecht1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/police.jpg" alt="" loading="lazy">
+    <img src="../assets/life/pond.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay13.jpg" alt="" loading="lazy">
+    <img src="../assets/life/food.jpg" alt="" loading="lazy">
+    <img src="../assets/life/birdball3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/moth.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay8.jpg" alt="" loading="lazy">
+    <img src="../assets/life/micropia4.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cake1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/church.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cat3.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay12.jpg" alt="" loading="lazy">
+    <img src="../assets/life/food1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/duck1.jpg" alt="" loading="lazy">
+    <img src="../assets/life/micropia.jpg" alt="" loading="lazy">
+    <img src="../assets/life/cake.jpg" alt="" loading="lazy">
+    <img src="../assets/life/momBond.jpg" alt="" loading="lazy">
+    <img src="../assets/life/bay1.jpg" alt="" loading="lazy">
+  </div>
+
+</main>
+
+
+
+<div class="quote-widget" id="quoteWidget">
+  <div class="pengu" id="quoteMascot" title="Click for another one">
+    <img src="../img/pengu.png" alt="quote when the quote" class="crisp">
+  </div>
+  <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

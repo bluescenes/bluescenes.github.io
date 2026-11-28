@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website attempts log</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* These samples belong to the log, not the real Projects panel. */
+        .log-jumps { display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin-top:1rem; }
+        .log-jumps a { text-underline-offset:.2em; }
+        .log-swatches { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem 1rem; }
+        .log-swatches li { display:flex; align-items:center; gap:.4rem; font-size:.85em; }
+        .log-swatches span { width:1.25rem; height:1.25rem; border:1px solid var(--accent-light, #b19dcc); border-radius:4px; }
+        .log-aside, .log-demo { margin:1.25rem 0; border:1px solid var(--accent-light, #b19dcc); border-radius:8px; padding:.8rem 1rem; }
+        .log-aside summary { cursor:pointer; }
+        .log-aside ul, .log-aside dl { margin-bottom:0; }
+        .log-aside li + li, .log-aside dd + dt { margin-top:.55rem; }
+        .log-aside dd { margin-left:1rem; }
+        .log-aside p:last-child { margin-top:.65rem; }
+        .log-demo figcaption { margin-bottom:.55rem; }
+        .log-demo label { cursor:pointer; }
+        .log-demo input { accent-color:var(--accent, #7a56ae); }
+        .log-scroll-wrap { position:relative; max-width:24rem; margin:.65rem 0 .2rem; padding-right:1.3rem; }
+        .log-scroll-pane { height:8.5rem; overflow-y:auto; scrollbar-width:none; border-radius:4px; background:var(--bg-elevated, #332c4e); color:var(--text, #e0dee0); }
+        .log-scroll-pane::-webkit-scrollbar { display:none; }
+        .log-scroll-pane ol { margin:0; padding:.35rem .6rem .35rem 2.25rem; }
+        .log-scroll-pane li { padding:.25rem .1rem; }
+        .log-scroll-track { position:absolute; top:0; bottom:0; right:0; width:14px; box-sizing:border-box; border:1.5px dashed var(--accent-light, #b19dcc); border-radius:999px; overflow:hidden; }
+        .log-scroll-thumb { position:absolute; top:3px; left:2px; right:2px; height:28px; background:var(--accent, #7a56ae); border-radius:999px; }
+        #log-old-cap:checked ~ .log-scroll-wrap .log-scroll-track { overflow:visible; }
+        #log-old-cap:checked ~ .log-scroll-wrap .log-scroll-thumb::before { content:''; position:absolute; top:-6px; left:50%; width:12px; height:12px; transform:translateX(-50%); border-radius:50%; background:inherit; }
+        .log-card-window { max-width:24rem; min-height:5rem; overflow:hidden; margin-top:.65rem; padding:0 .8rem .7rem; border-top:1px dashed var(--accent-light, #b19dcc); }
+        .log-demo-card { max-width:18rem; padding:.55rem .75rem; transform:rotate(-2deg) translateY(-5px); border:1px solid var(--accent-light, #b19dcc); border-radius:6px; background:var(--bg-elevated, #332c4e); color:var(--text, #e0dee0); }
+        .log-demo-card span { display:block; font-size:.8em; }
+        #log-card-room:checked ~ .log-card-window { padding-top:.7rem; }
+    </style>
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<header class="site-nav">
+    <ul class="nav-inner">
+        <li><a class="tab" href="../index.html#home">Home</a></li>
+        <li><a class="tab" href="../index.html#projects/ideas">Projects</a></li>
+        <li><a class="tab" href="../index.html#about">About</a></li>
+        <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+        <li><a class="tab" href="../index.html#misc/log">Misc</a></li>
+    </ul>
+</header>
+
+
+
+
+<main>
+    <a class="back-link" href="../index.html#misc/log">← Back to Entry Log</a>
+
+    <div class="project-header">
+        <h1 class="section-label">Website</h1>
+        <p class="project-tagline"><time datetime="2026-02-28">28/02/2026</time></p>
+    </div>
+
+    <div class="project-section">
+        <p>I wanted somewhere to put the things I make between uni and everything else. Some of it gets a whole page. Some of it is a photo I like. And sometimes the project isn't done because I ran out of money for resin. It can go up anyway.</p>
+
+        <nav class="log-jumps" aria-label="On this page">
+            <a href="#style">Style</a>
+            <a href="#projects-pane">Projects tab</a>
+            <a href="#travel">Travel photos</a>
+            <a href="#mascot">Pengu</a>
+            <a href="#project-pages">Project pages</a>
+        </nav>
+    </div>
+
+    <section class="project-section" id="style">
+        <h2>Which purple goes where</h2>
+        <p>CSS is.. oh my god.. CSS. Picking one purple took about five minutes. Picking the purple for the bit of the page that sits <em>on top of</em> that purple took considerably longer. Once I gave the colors names in <code>style.css</code>, I could adjust the background without hunting down every hex code that happened to look like it.</p>
+
+        <ul class="log-swatches" aria-label="A few colors from the stylesheet">
+            <li><span style="background:var(--bg, #2a2542)"></span>page</li>
+            <li><span style="background:var(--bg-elevated, #332c4e)"></span>cards &amp; notes</li>
+            <li><span style="background:var(--accent, #7a56ae)"></span>selected</li>
+            <li><span style="background:var(--accent-light, #b19dcc)"></span>edges</li>
+        </ul>
+
+        <p>The fonts ended up getting jobs too: handwriting for the tabs and big labels, Space Grotesk for reading, and mono for the little bits around the edges. I liked Cantarell for the project headings but the letters looked like they were refusing to stand next to each other. A small negative <code>letter-spacing</code> got me closer than trying another rounder font.</p>
+
+        <details class="log-aside">
+            <summary>Other things I fiddled with for too long</summary>
+            <ul>
+                <li><strong>The stars:</strong> they're little CSS gradients, not an image. I fixed them behind the page, let their opacity drift a little, and made them ignore clicks so they couldn't get in the way.</li>
+                <li><strong>The tabs:</strong> the chopped corner is a cutout on the button itself. The squiggly line under the big headings is a separate decoration, so it doesn't have to fight the letters for space.</li>
+                <li><strong>“technical?” and “CV?”:</strong> I liked the look of scribbling something over the tabs until the tabs started painting over the scribbles. Moving the notes up gave them space; putting them above the tabs in the stacking order made sure the bottom didn't vanish behind the button.</li>
+            </ul>
+        </details>
+    </section>
+
+    <section class="project-section" id="projects-pane">
+        <h2>One Projects tab, two scrollbars</h2>
+        <p>I wanted Projects to feel like a little tray I could rummage through. Ideas and PoCs got their own scrolling area, so going through the cards didn't send the whole page off with them. The scrollbar on the far right is still the browser's page scrollbar with some CSS on it: stripes, square edges, little arrows where the browser shows them. The dashed one inside Projects is a different thing entirely.</p>
+
+        <p>The cards are what actually scroll. The dashed track and the purple thumb are just drawn alongside them. JavaScript measures how much of the list fits in the pane to decide how tall the thumb should be. Then it reads how far I've scrolled to decide where the thumb goes. Halfway down the list means halfway through the space the thumb can <em>actually travel</em>, not halfway through the full track.</p>
+
+        <figure class="log-demo" id="log-scroll-demo">
+            <figcaption><strong>The scrollbar, in miniature.</strong> Scroll the list, or Tab into it and use the arrow keys.</figcaption>
+            <input type="checkbox" id="log-old-cap">
+            <label for="log-old-cap">Show the old cap</label>
+            <div class="log-scroll-wrap">
+                <div class="log-scroll-pane" tabindex="0" role="region" aria-label="Scrollable list of website notes">
+                    <ol>
+                        <li>First pass at Projects</li>
+                        <li>Make room for the PoCs</li>
+                        <li>Tilt the cards a little</li>
+                        <li>Try a stripe on the page scrollbar</li>
+                        <li>Make the inner track dashed</li>
+                        <li>Give the cards a thumbnail view</li>
+                        <li>Check it at phone width</li>
+                        <li>Go back up and stare at that knob again</li>
+                    </ol>
+                </div>
+                <div class="log-scroll-track" aria-hidden="true"><span class="log-scroll-thumb"></span></div>
+            </div>
+        </figure>
+
+        <p>The bit sticking above the track in the old version was a circle I'd added on purpose. Good idea until I put a 12 px circle inside a rail that was narrower than that on the inside, then nudged the circle six pixels up for good measure. The rounded thumb didn't need a second round thing attached to it. I ditched the cap and left a few pixels at the ends of the rail instead.</p>
+
+        <details class="log-aside">
+            <summary>The two measurements I kept mixing up</summary>
+            <dl>
+                <dt><strong>How big is the thumb?</strong></dt>
+                <dd>If I can see about a third of the list, the thumb takes up about a third of the track, with a floor so it doesn't disappear into a speck.</dd>
+                <dt><strong>How far can it move?</strong></dt>
+                <dd>The inside height of the track, minus the end padding and the height of the thumb. If I forget to subtract the thumb itself, its bottom can go past the end even if its top is technically still inside.</dd>
+            </dl>
+            <p>The real Projects script runs the measurements again when I scroll, resize, switch panels, or change the gallery view. There's no point measuring a panel that's hidden; I measure it when it opens instead.</p>
+        </details>
+
+        <h3 class="subsection-heading">The top of the first card kept disappearing</h3>
+        <p>I rotated the cards fractions of a degree so they wouldn't all sit perfectly straight. Then I made them lift a little on hover. Both were fine until a card did it against the top edge of the scrolling area. CSS was doing exactly what I'd asked: anything outside that edge got cut off. I didn't need to flatten the cards. I needed to give the top row a few pixels of room.</p>
+
+        <figure class="log-demo">
+            <figcaption><strong>Same card, different padding.</strong> Toggle the room at the top to see why the border was getting clipped.</figcaption>
+            <input type="checkbox" id="log-card-room" checked>
+            <label for="log-card-room">Give the card room</label>
+            <div class="log-card-window"><div class="log-demo-card">Ideas <span>slightly crooked on purpose</span></div></div>
+        </figure>
+
+        <p>That little circle that toggles the Projects gallery doesn't load a separate gallery. It puts a class on the same set of cards. CSS packs the thumbnails closer and hides the descriptions. Click it again and the prose is still there. It was pleasing to discover I could just change how the existing stuff was laid out.</p>
+
+        <h3 class="subsection-heading">Going back to the right place</h3>
+        <p>The other detail I would've missed if I only ever entered through Home: a project needs to link back to the part of the site it came from. <code>#projects/ideas</code> tells the main page to open Projects and then Ideas. JavaScript reads the bit after the hash and shows that panel instead of making me find my way back every time I close a project.</p>
+    </section>
+
+    <section class="project-section" id="travel">
+        <h2>A wall of travel photos</h2>
+        <p>For the <a href="../hobbies/travels.html">travel page</a>, I started out looking at a <a href="https://www.w3schools.com/howto/howto_css_image_grid_responsive.asp">W3Schools photo-grid example</a>. What I ended up with was four columns that shrink down to three, two, and then one as the screen narrows. The photos keep their own heights instead of getting forced into identical boxes.</p>
+        <p>I mixed up the filenames so I wouldn't get five duck pictures in a row, then moved one line and acted betrayed when half the wall moved. The browser is trying to keep the columns roughly the same height. A tall photo can change where a column ends, even though all the files are still in the order I wrote them.</p>
+
+        <h3 class="subsection-heading">In compressing images</h3>
+        <p>I ran a bunch of the travel photos through <span class="hover-note" tabindex="0">Squoosh<span class="hover-note-box">An image converter that lets you compare the original and the export before downloading.</span></span>. It was mostly opening, checking, saving, and doing it all again. By the time I got to the newer batch, a lot of them were already so small that my exports were coming out bigger. I have no idea at which point between my camera roll and Discord they got that small. I kept the smaller files. They're little on the page; nobody needs me up at the second bell shaving another kilobyte off a duck.</p>
+
+        <div class="image-pair">
+            <figure class="attempt-figure photo-frame">
+                <img src="../assets/htmlLog/uncompressedPics.jpg" alt="" loading="lazy">
+                <figcaption>uncompressed</figcaption>
+            </figure>
+            <figure class="attempt-figure photo-frame">
+                <img src="../assets/htmlLog/compressed.jpg" alt="" loading="lazy">
+                <figcaption>compressed woo</figcaption>
+            </figure>
+        </div>
+
+        <p>I also set the gallery photos to load as you get near them. That doesn't make the files any smaller. It just means the browser doesn't have to ask for the duck at the very bottom while you're still looking at the top.</p>
+    </section>
+
+    <section class="project-section" id="mascot">
+        <h2>Website mascot</h2>
+        <p><span class="hover-note" tabindex="0">Pengu<span class="hover-note-box"><img src="../assets/htmlLog/pengu.jpg" alt="My penguin plushie"></span></span>! One of my many plushies.</p>
+
+        <figure class="photo-frame">
+            <img src="../assets/htmlLog/pengu.jpg" alt="My penguin plushie, the reference for the pixel mascot" loading="lazy">
+            <figcaption>Avast, fowl fiend!</figcaption>
+        </figure>
+
+
+        <div class="attempt-row">
+            <div class="attempt-figure">
+                <video id="pengu-drawing" controls preload="metadata" muted aria-label="Pengu pixel drawing process">
+                    <source src="../assets/htmlLog/pengu.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <p>Originally, I wanted flat colors, which you can see at <a id="pengu-timestamp" href="../assets/htmlLog/pengu.mp4#t=18" aria-label="Jump to 18 seconds in the Pengu video">0:18</a>. From afar, it reminded me a little too much of the Linux penguin, <span class="hover-note" tabindex="0">Tux<span class="hover-note-box"><img src="../assets/htmlLog/tux.png" alt="Tux, the Linux penguin"></span></span>. I liked it better once he started looking more like the plushie again.</p>
+        </div>
+
+        <p>Pengu was also the first bit of JavaScript I could explain to myself without staring at it. The quotes are a list. When I click him, he goes to the next line, and after the last one he goes back to the first. He also does it on his own every few seconds, unless you've asked your device for less motion. The fussier part was getting him to fade when there's text behind him. I like him down there. I also like being able to read the last word of a sentence.</p>
+        <details class="log-aside">
+            <summary>How the bubble stays out of the way (mostly)</summary>
+            <p>The corner check isn't following every pixel of Pengu. It watches a patch at the bottom right of the screen and dims him if a paragraph or heading enters that patch. Float over him and he comes back properly. The little stair-step tail on the bubble is CSS, and the page asks the browser to keep the actual pixel art sharp when it resizes it.</p>
+        </details>
+    </section>
+
+    <section class="project-section" id="project-pages">
+        <h2>Making actual project pages</h2>
+
+        <h3 class="subsection-heading">The naginata page, good lord</h3>
+        <p>I thought getting a <code>.glb</code> onto the page would be the difficult bit. The harder part was getting the little viewer, its caption, and the bit I wrote about it to sit together without crowding each other. I already had a row that put an image on the left and text on the right. I used it for video too, then made a slightly wider version for the model. On my phone it's one column again. No one wants to read three words per line next to a video the width of a biscuit.</p>
+
+        <p>The blade switch was a particularly stupid little mystery. The second model loaded when I opened the page. I'd switch to the first one and couldn't go back. It turned out the page's starting model and the button's target were written in two different places: the HTML had the new file path and JavaScript had the old one. Refreshing was just starting over with the good path.</p>
+
+        <details class="log-aside">
+            <summary>Three bugs where I was looking at the wrong thing</summary>
+            <ul>
+                <li><strong>The GIF that “wouldn't work”:</strong> I had closed the hover box before the image, so the box I was revealing was empty. I was also missing the <code>../</code> in the path. Neither of those things was a problem with GIFs.</li>
+                <li><strong>The gap in the hover photo:</strong> the image worked, but it picked up the big margins meant for regular project photos. I took the margins off images <em>inside the little box</em> instead of changing every photo on the site.</li>
+                <li><strong>Tab jumping straight to the middle of the page:</strong> I'd numbered the hover notes from one up, thinking that was more organized. Positive numbers cut the line ahead of the normal links and buttons. Zero put each note back where it lived in the sentence.</li>
+            </ul>
+        </details>
+
+        <h3 class="subsection-heading">Some things finally got to share a stylesheet</h3>
+        <p>I kept reaching for another <code>&lt;br&gt;</code> when what I wanted was space between paragraphs. Once the paragraphs were actually separate, I could set that space in one place. Same thing with captions and the two-photo rows. I didn't need to decide the gap again every time I put two pictures beside each other.</p>
+
+        <p>On the acrylic cube page I wanted the six pictures laid out like an unfolded cube, not lined up as thumbnails. I put the faces in specific grid squares and reused the shape for the model views. Then I gave that version more width without making the photo version bigger too. That felt like a better use of a second class than naming another whole layout and copying everything into it.</p>
+
+        <p>The shared JavaScript was the same sort of lesson. I had a slideshow script that tried to show a slide on pages that didn't have one. One error there could stop the code further down the file from running. Checking for slides before doing anything meant I could keep the same script on a plain log page without the slideshow complaining from another room.</p>
+
+        <p>I like being at the point where I can add a page and spend most of the time on what goes in it. Most of the time. I reserve the right to open <code>style.css</code> again over one pixel.</p>
+    </section>
+</main>
+
+<div class="quote-widget" id="quoteWidget">
+    <div class="pengu" id="quoteMascot" title="Click for another one">
+        <img src="../img/pengu.png" alt="Pengu" class="crisp">
+    </div>
+    <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+
+<script src="../js/main.js" defer></script>
+<script>
+    const penguVideo = document.getElementById('pengu-drawing');
+    const penguTimestamp = document.getElementById('pengu-timestamp');
+
+    penguTimestamp.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        penguVideo.currentTime = 18;
+    });
+
+    const logScrollDemo = document.getElementById('log-scroll-demo');
+    const demoPane = logScrollDemo.querySelector('.log-scroll-pane');
+    const demoTrack = logScrollDemo.querySelector('.log-scroll-track');
+    const demoThumb = logScrollDemo.querySelector('.log-scroll-thumb');
+    const oldCapToggle = document.getElementById('log-old-cap');
+
+    function updateLogScrollDemo() {
+        const pad = oldCapToggle.checked ? 0 : 3;
+        const usable = Math.max(0, demoTrack.clientHeight - 2 * pad);
+        const visibleFraction = Math.min(1, demoPane.clientHeight / (demoPane.scrollHeight || 1));
+        const thumbHeight = Math.min(usable, Math.max(28, usable * visibleFraction));
+        const maxScroll = demoPane.scrollHeight - demoPane.clientHeight;
+        const progress = maxScroll > 0 ? Math.max(0, Math.min(1, demoPane.scrollTop / maxScroll)) : 0;
+        demoThumb.style.height = `${thumbHeight}px`;
+        demoThumb.style.top = `${pad + progress * (usable - thumbHeight)}px`;
+    }
+
+    demoPane.addEventListener('scroll', updateLogScrollDemo, { passive: true });
+    oldCapToggle.addEventListener('change', updateLogScrollDemo);
+    if ('ResizeObserver' in window) {
+        const demoResize = new ResizeObserver(updateLogScrollDemo);
+        demoResize.observe(demoPane);
+        demoResize.observe(demoPane.querySelector('ol'));
+    } else {
+        window.addEventListener('resize', updateLogScrollDemo);
+    }
+    updateLogScrollDemo();
+</script>
+</body>
+</html>

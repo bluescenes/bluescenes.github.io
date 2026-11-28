@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon says cube</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap" rel="stylesheet"><!-- one level up, since this file lives in /projects -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute">
+    <defs>
+        <filter id="wobble">
+            <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="5"/>
+        </filter>
+        <filter id="wobble-soft">
+            <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+        </filter>
+    </defs>
+</svg>
+
+<header class="site-nav">
+    <ul class="nav-inner">
+        <li><a class="tab" href="../index.html#home">Home</a></li>
+        <li class="dropdown">
+            <span class="note">technical?</span>
+            <a class="tab" href="../index.html#projects/ideas">Projects</a>
+            <div class="dropdown-menu">
+                <a href="../index.html#projects/ideas">Ideas</a>
+                <a href="../index.html#projects/pocs">PoCs</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <span class="note">CV?</span>
+            <a class="tab" href="../index.html#about">About</a>
+            <div class="dropdown-menu"><a href="../index.html#about">CV</a></div>
+        </li>
+        <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+        <li class="dropdown">
+            <a class="tab" href="../index.html#misc/log">Misc</a>
+            <div class="dropdown-menu">
+                <a href="../index.html#misc/log">Entry Log</a>
+                <a href="../index.html#misc/analysis">Analysis</a>
+            </div>
+        </li>
+    </ul>
+</header>
+
+<main>
+    <a class="back-link" href="../index.html#misc/log">← Back to Entry Log</a>
+
+    <div class="project-header">
+        <h1 class="section-label">Website</h1>
+        <p class="project-tagline">28/02/2026</p>
+    </div>
+
+    <div class="project-section">
+        <p>start with a good reason why i started, uh, more stuff more stuff. w3schools mentioned yeyayye</p>
+
+
+        <p>For the site of <a href="../hobbies/travels.html">travels</a> and some other site to be here. <a href="https://www.w3schools.com/howto/howto_css_image_grid_responsive.asp">I blatantly got ts from w3schools</a> </p>
+    </div>
+
+</main>
+
+
+<div class="quote-widget" id="quoteWidget">
+    <div class="pengu" id="quoteMascot" title="Click for another one">
+        <img src="../img/pengu.png" alt="quote when the quote" class="crisp">
+    </div>
+    <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+<script src="../js/main.js" defer></script>
+</body>
+</html>

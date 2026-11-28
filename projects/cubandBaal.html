@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon says cube</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap" rel="stylesheet"><!-- one level up, since this file lives in /projects -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="wobble">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5"/>
+    </filter>
+    <filter id="wobble-soft">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/>
+    </filter>
+  </defs>
+</svg>
+
+<header class="site-nav">
+  <ul class="nav-inner">
+    <li><a class="tab" href="../index.html#home">Home</a></li>
+    <li class="dropdown">
+      <span class="note">technical?</span>
+      <a class="tab" href="../index.html#projects/ideas">Projects</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#projects/ideas">Ideas</a>
+        <a href="../index.html#projects/pocs">PoCs</a>
+      </div>
+    </li>
+    <li class="dropdown">
+      <span class="note">CV?</span>
+      <a class="tab" href="../index.html#about">About</a>
+      <div class="dropdown-menu"><a href="../index.html#about">CV</a></div>
+    </li>
+    <li><a class="tab" href="../index.html#hobbies">Hobby / Studies</a></li>
+    <li class="dropdown">
+      <a class="tab" href="../index.html#misc/log">Misc</a>
+      <div class="dropdown-menu">
+        <a href="../index.html#misc/log">Entry Log</a>
+        <a href="../index.html#misc/analysis">Analysis</a>
+      </div>
+    </li>
+  </ul>
+</header>
+
+<main>
+  <a class="back-link" href="../index.html#projects/ideas">← Back to Projects</a>
+
+  <div class="project-header">
+    <h1 class="section-label">Cat Cube</h1>
+    <p class="project-tagline">Encouraging recreation for everyone</p>
+    <div class="tag-row">
+      <span class="tag">completed</span>
+      <span class="tag">ehh</span>
+      <span class="tag">alright</span>
+    </div>
+  </div>
+
+  <div class="project-image"><img src="../assets/cubandBaal/cute.png"></div>
+
+  <div class="project-section">
+    <p> Within one of my studies, they have assigned us a partnership to the local Eindhoven daycare home <a href="https://www.pertoeti.nl/" target="_blank">Pertoeti</a>.</p>
+
+    <p>I had the pleasure of playing Jenga with a nice woman named Suamaya who suffers from Down Syndrome. There was a very clear language barrier within my own lack of Dutch comprehension from the caretaker as well, but I think the experience has helped me understand her situation and physical constraints in designing a toy for leisure.</p>
+
+    <p> There were a few ideas. Truth be told, I had wanted to make some kind of toaster/microwave bicycle switch. Considering it's just technically just one switch and dynamo thingy, it'd be pretty nice. I had asked the caretaker if she, Suamaya, does own a bike. She couldn't steer well, but she can cycle. Though I didn't believe it'd be personally fun for her to cycle and power up her food per se.</p>
+
+    <p> Another idea was an interactive plushie, one was a kind of self-balancing ball she could enjoy with her limited mobility, etc. Ultimately, it was decided that it was a Simon Says kind of toy. A cube with 5 working sides, with the bottom empty. Tailored to be either resting on a desk or on someone's lap. The initial idea is just to see if the lights light up, and the correct button is pressed, it'd play a sound. I decided on the primitive code because I made the toy with her and the rest of the daycare people in mind. </p>
+  </div>
+
+  <div class="project-section">
+    <h2>Progress</h2>
+    <p> One of the requirements given by the instructors is that it has to be made of recycled material. And they had rejected recycled wood plank for laser cutting, thus I had chosen to go with cardboard. For learning purposes, the Trotec laser cutter they had at Fontys Pulsed can cut thin cardboard, thus it was designed with that in mind. </p>
+
+    <p>The idea is to have a cube's exoskeleton and then a cube within (with all electronics and all).</p>
+
+    <h3 class="subsection-heading">First prototype</h3>
+
+    <figure class="photo-frame">
+      <img src="../assets/cubandBaal/firstProtoLaserInner.png" alt="loosely taped inner cube 67676767">
+      <figcaption>the inner cube, loosely taped together</figcaption>
+    </figure>
+    <p>This is the inner cube you're seeing. You can already see a few issues with it, considering it was designed with hot glue in mind, it'd be a debugging hell.</p>
+    <p> The sleeve that is cut out of cardboard couldn't bend as much as I wanted them to, considering their thickness was 4mm. So I scavenged my house, this is one of the only times I am grateful that I did not throw away my cardboard just yet. </p>
+
+    <div class="attempt-row">
+      <figure class="attempt-figure">
+        <img src="../assets/cubandBaal/skeletonCereal.png" alt="cube skeleton cut from a cereal box">
+      </figure>
+      <div>
+        <p> I.. cut these by hand. From one of my cereal boxes.</p>
+        <div>ㅤ</div>
+        <p>Granted, for a first prototype, it wasn't bad. And I was in too deep into the design to truly bother re-designing the cube again.</p>
+      </div>
+    </div>
+
+
+    <p>There were two configurations of buttons I had in mind. One was the button in the all four corners of the acrylic plates, the other was to use my excess keyboard switches (in a different project for a custom keyboard, soldering nightmare, there's a reason why people order PCBs instead).</p>
+
+    <div class="row">
+      <div class="column">
+        <img src="../assets/cubandBaal/buttons.png" alt="4 buttons" style="width:100%">
+      </div>
+      <div class="column">
+        <img src="../assets/cubandBaal/buttonsSwitch.png" alt="switch" style="width:100%">
+      </div>
+    </div>
+
+    <p>As seen above. ultimately the keyboard switches were decided because the clicking sound is more satisfying than the one of the four buttons being activated in my opinion.</p>
+    <!--electrical-->
+    <p>I didn't bother with an electrical schematic for such a primitive project to be honest, I should fix my aversion with making electrical diagrams.</p>
+
+    <p> Badly summarized, it's as below. </p>
+    <div class="photo-frame">
+      <img src="../assets/cubandBaal/arduino.png" style="width:100%">
+    </div>
+
+    <p>Something something I made it with the thought of repairing it in mind, so I crimped and made connectors and wires myself for the shield board on the Arduino. As for why it's cut diagonal to the side, arduino boards aren't <span class="hover-note" tabindex="0">symmetrical<span class="hover-note-box">Is this so they could sell more boards or is it so people wouldn't put the shield on on the wrong side?</span></span>. There's a shared ground and power bus, And the five black and white plug thingies are for the buttons on the top right!</p>
+
+    <div class="photo-frame">
+      <img src="../assets/cubandBaal/arduinoShieldandConnectors.png" style="width:100%">
+    </div>
+
+    <p><span class="hover-note" tabindex="0">The back<span class="hover-note-box"><img src="../assets/cubandBaal/backPCB.png"></span></span> doesn't look all too good. This is the 2nd iteration of a failed first attempt due to the first being kinda choppy. Though it's not bad for my first time making one :D</p>
+
+    <p>I also trim off the resistor ends to make quick connections instead of buying the wires meant for PCBs. You can see this on the underlined image (❁´◡`❁)</p>
+
+    <p>And you've seen the buttons on the sides of the plates (x1 each) before.</p>
+
+    <figure class="video-frame">
+      <video width="320" height="240" autoplay muted loop>
+        <source src="../assets/cubandBaal/workingProtostrip.mp4" type="video/mp4">
+        <source src="../assets/cubandBaal/workingProtostrip.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>working LED strip test</figcaption>
+    </figure>
+
+
+    <!--cardboard-->
+    <p>Oh yeah, when I have to recut the cardboard bc the good <span class="hover-note" tabindex="0">Trotec laser cutter<span class="hover-note-box">Broken from improper maintenance. There was around two years' worth of print jobs within about 50GB of storage. Half were old uncleared jobs, the other half was the Trotec repeatedly downloading corrupted updates and stacking up. I saw a maintenance call-out with a Trotec employee and a full recalibration of every material.</span></span> only worked for ONE day at the beginning, I had to use my diode laser cutter instead of their co2. I bought this one and learnt a very hard lesson on why I should've just bought a second-hand co2 laser cutter instead of a new diode one. Granted, there's not a lot of co2 ones out there for hobby grades.</p>
+
+    <p>A few things why that's <i>bad</i> bad. A co2 laser generates its beam inside a gas tube, which produces a perfectly round circle dot. While the diode laser is more often than not an oblong rectangle or ellipse. Which means while it might be okay to cut in one direction, the other axis SUCKSSSSSS</p>
+
+    <div class="row">
+      <div class="column">
+        <img src="../assets/cubandBaal/burntBottomPlate1.png" alt=lol" style="width:100%">
+      </div>
+      <div class="column">
+        <img src="../assets/cubandBaal/burntBottomPlate2.png" alt="lmao" style="width:100%">
+      </div>
+    </div>
+
+    <p>Even after iterating how many loops or crank the speed of the laser up and down, the result is more or less unsatisfactory. The best one is 1 pass and 100% power, haha.</p>
+
+    <figure class="video-frame">
+      <video width="320" height="140" autoplay muted loop>
+        <source src="../assets/cubandBaal/burntCardboard.mp4" type="video/mp4">
+        <source src="../assets/cubandBaal/burntCardboard.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>my hopes and dreams</figcaption>
+    </figure>
+
+    <p>Eventually, I did the cutting test again to mark it just enough to engrave and do the rest by knife ;(</p>
+
+    <p>Halfway through, it felt a little too clinical with just cardboard and acrylic, so I made a trip to a specialty sewing shop for fur to soften the <span class="hover-note" tabindex="0">look<span class="hover-note-box"><img src="../assets/cubandBaal/firstFur.png"></span></span>. It's sold by the meter, and they had 1.5m left for the fur I wanted, and let the remaining 0.5m go for free, so the whole thing came to about €10 :D</p>
+
+    <h3 class="subsection-heading">Acrylic</h3>
+    <p><span class="hover-note" tabindex="0">Modeling<span class="hover-note-box"><img src="../assets/cubandBaal/catSketch2.png"></span></span> was a breeze because I like CAD a lot. Though more notably, I had chosen to model the front face of the cube to match one of my favorite plushies at home, <span class="hover-note" tabindex="0">Baal<span class="hover-note-box"><img
+            src="../assets/cubandBaal/baalAcrylic.png" height="1280" width="720"/></span></span>. It was more or less because I'd like to already have a framework of how the toy can also look approachable and provide comfort for other people as well.</p>
+
+    <div class="gallery-five">
+      <a href="#"><img src="../assets/cubandBaal/heart.PNG" alt="Top left"></a>
+      <a href="#"><img src="../assets/cubandBaal/triangle.PNG" alt="Top right"></a>
+      <a href="#"><img src="../assets/cubandBaal/circle.PNG" alt="Bottom left"></a>
+      <a href="#"><img src="../assets/cubandBaal/cat.PNG" alt="Bottom middle"></a>
+      <a href="#"><img src="../assets/cubandBaal/X.PNG" alt="Bottom right"></a>
+    </div>
+
+    <h3 class="subsection-heading">Color overlay</h3>
+    <p>To give the cardboard color and (allegedly) save me time, I had colored paper cut off the same DXF files the same cardboard were used for. Here is a cutout version of which colors I assigned to which acrylic plates.</p>
+    <figure class="photo-frame">
+      <img src="../assets/cubandBaal/acrylicColor.png" alt="Color overlay">
+    </figure>
+
+
+    <p>The idea is then to glue it after onto the surface for the pop of color :D I can do this at home with my laser cutter, fortunately. All it took was converting the solidworks' dxf files into svg (via Inkscape) then cutting it via a <span class="hover-note" tabindex="0">program<span class="hover-note-box"><img src="../assets/cubandBaal/lasergrbl.png"></span></span>.</p>
+    <figure class="video-frame">
+      <video width="320" height="140" autoplay muted loop>
+        <source src="../assets/cubandBaal/laserCutpaper.mp4" type="video/mp4">
+        <source src="../assets/cubandBaal/laserCutpaper.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>I like LaserGRBL</figcaption>
+    </figure>
+  </div>
+
+  <!--eueueueueu-->
+  <div class="project-section">
+    <h2>Outcome</h2>
+    <p>This is the box orientation when one of the sides are lit up, the orientation should be okay enough to understand I think. With top being the circle and bottom being empty for the battery and switch. The entrance of the hinge of the bottom plate that holds the cut still are <span class="hover-note" tabindex="0">magnets<span class="hover-note-box">as for how to take the bottom part out? If you smack it real hard (via table edge) or a firm hand, the entrance will fall right off, which the batteries will be right at the cutout square to easily replace the battery!</span></span>! With stoppers from within so it wouldn't fall inward.</p>
+
+    <div class="cube-net">
+      <a href="../assets/cubandBaal/cat.png" target="_blank"><img src="../assets/cubandBaal/5.png" alt="side panel 5"></a>
+      <a href="../assets/cubandBaal/2.png" target="_blank"><img src="../assets/cubandBaal/2.png" alt="side panel 2"></a>
+      <a href="../assets/cubandBaal/1.png" target="_blank"><img src="../assets/cubandBaal/1.png" alt="side panel 1"></a>
+      <a href="../assets/cubandBaal/3.png" target="_blank"><img src="../assets/cubandBaal/3.png" alt="side panel 3"></a>
+      <a href="../assets/cubandBaal/4.png" target="_blank"><img src="../assets/cubandBaal/4.png" alt="side panel 4"></a>
+      <a href="../assets/cubandBaal/bottom1.png" target="_blank"><img src="../assets/cubandBaal/bottom1.png" alt="bottom"></a>
+    </div>
+
+    <p>Enough yapping, here's the thing when the thing does the thing</p>
+    <figure class="video-frame">
+      <video width="320" height="240" controls>
+        <source src="../assets/cubandBaal/finalfinalfinalfinalfinal.mp4" type="video/mp4">
+        <source src="../assets/cubandBaal/finalfinalfinalfinalfinal.ogg" type="video/ogg">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>working video!</figcaption>
+    </figure>
+  </div>
+
+  <!--  huh-->
+  <div class="project-section">
+    <h2>Feedback</h2>
+    <p>She liked it, I think? A huge shortcoming is how she fails to acknowledge the back of the cube, so her caretaker has to uh.. rotate it. Though some more capable at the day care had no issue with it. I enjoyed the process and this cube, <span class="hover-note" tabindex="0">Cub<span class="hover-note-box">haha my plushie is named Baal and this thing is Cub haha get it? haha..</span></span> will now go to a new home!</p>
+    <figure class="photo-frame">
+      <img src="../assets/cubandBaal/wawawa.jpg" alt="picture">
+    </figure>
+  </div>
+</main>
+
+
+<div class="quote-widget" id="quoteWidget">
+  <div class="pengu" id="quoteMascot" title="Click for another one">
+    <img src="../img/pengu.png" alt="quote when the quote" class="crisp">
+  </div>
+  <div class="quote-bubble" id="quoteText">Good day ┏ (゜ω゜)=👉.</div>
+</div>
+<script src="../js/main.js" defer></script>
+</body>
+</html>
