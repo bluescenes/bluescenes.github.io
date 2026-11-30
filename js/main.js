@@ -72,7 +72,6 @@ const quotes = [
   "Owowow",
   "People not knowing what they're doing? That's just par for the course. If they actually knew, they wouldn't do nearly as much.",
   "When you find your shoes, you'll find your way.",
-  "When you feel like you have to tear down a wall just to breathe, maybe try shifting your perspective first.",
   "I understand why old people type like this...... it's so addicting...... like a bitch just be trailing off...... ominously.... who knows.."
 ];
 let qIndex = 0;
@@ -89,7 +88,7 @@ if(qText && mascot){
   if(!prefersReducedMotion){ setInterval(nextQuote, 7000); }
 }
 
-/* ---------- dim the mascot when text is under it ---------- */
+// useless dimming
 const widget = document.getElementById('quoteWidget');
 if (widget) {
   const textEls = document.querySelectorAll('main p, main h1, main h2, main li');
